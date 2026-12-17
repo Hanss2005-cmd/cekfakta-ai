@@ -1,0 +1,74 @@
+{
+  "best_model": "LinearSVC",
+  "dataset_size": 23765,
+  "train_size": 19012,
+  "test_size": 4753,
+  "feedback_samples_used": 3,
+  "last_trained_at": "2026-12-17T16:49:10.627398+00:00",
+  "best_confusion_matrix": {
+    "matrix": [
+      [
+        2364,
+        64
+      ],
+      [
+        55,
+        2270
+      ]
+    ],
+    "tn": 2364,
+    "fp": 64,
+    "fn": 55,
+    "tp": 2270
+  },
+  "models": {
+    "MultinomialNB": {
+      "accuracy": 0.9419,
+      "precision": 0.968,
+      "recall": 0.9114,
+      "f1_score": 0.9389,
+      "confusion_matrix": [
+        [
+          2358,
+          70
+        ],
+        [
+          206,
+          2119
+        ]
+      ]
+    },
+    "LogisticRegression": {
+      "accuracy": 0.9716,
+      "precision": 0.9696,
+      "recall": 0.9725,
+      "f1_score": 0.971,
+      "confusion_matrix": [
+        [
+          2357,
+          71
+        ],
+        [
+          64,
+          2261
+        ]
+      ]
+    },
+    "LinearSVC": {
+      "accuracy": 0.975,
+      "precision": 0.9726,
+      "recall": 0.9763,
+      "f1_score": 0.9745,
+      "confusion_matrix": [
+        [
+          2364,
+          64
+        ],
+        [
+          55,
+          2270
+        ]
+      ]
+    }
+  }
+}
