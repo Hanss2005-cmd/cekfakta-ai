@@ -89,9 +89,9 @@ export default function MetricsPanel({
     METRIC_OPTIONS.find((opt) => opt.key === chartMetric)?.label || 'F1-Score';
 
   return (
-    <section className="animate-fade-in-up mb-8 overflow-hidden rounded-3xl border border-indigo-200/80 bg-white shadow-xl shadow-indigo-500/5 dark:border-indigo-500/25 dark:bg-slate-900 dark:shadow-none">
+    <section className="animate-fade-in-up mb-6 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
       {/* Header */}
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 bg-gradient-to-r from-indigo-50/80 via-white to-slate-50/70 px-6 py-4 dark:border-slate-800 dark:from-indigo-950/40 dark:via-slate-900 dark:to-slate-900">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-slate-50/70 px-6 py-4 dark:border-slate-800 dark:bg-slate-950/50">
         <div className="flex items-center gap-3">
           <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-sm shadow-indigo-500/25">
             <BarChart3 className="h-5 w-5" />

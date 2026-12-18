@@ -13,21 +13,10 @@
   }
 }
 
-/* Subtle editorial dot-grid pattern for hero backdrop */
-.bg-editorial-grid {
-  background-image: radial-gradient(rgba(99, 102, 241, 0.14) 1px, transparent 1px);
-  background-size: 22px 22px;
-}
-
-.dark .bg-editorial-grid {
-  background-image: radial-gradient(rgba(129, 140, 248, 0.14) 1px, transparent 1px);
-  background-size: 22px 22px;
-}
-
 @keyframes fadeInUp {
   from {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(8px);
   }
   to {
     opacity: 1;
@@ -36,19 +25,20 @@
 }
 
 .animate-fade-in-up {
-  animation: fadeInUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation: fadeInUp 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-@keyframes shimmer {
-  0% {
-    background-position: -200% 0;
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
   }
-  100% {
-    background-position: 200% 0;
+  to {
+    opacity: 1;
+    transform: translateX(0);
   }
 }
 
-.animate-shimmer {
-  background-size: 200% 100%;
-  animation: shimmer 1.8s linear infinite;
+.animate-slide-in-right {
+  animation: slideInRight 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
